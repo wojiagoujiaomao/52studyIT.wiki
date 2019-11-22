@@ -1,6 +1,6 @@
 # 资料获取地址：[http://www.52studyit.top](http://www.52studyit.top)
 # 资料类别
-### [android开发](https://github.com/wojiagoujiaomao/52studyIT/wiki/android%E5%BC%80%E5%8F%91)
+### [android开发](https://github.com/wojiagoujiaomao/52studyIT/wiki/android开发)
 ### android逆向
 ### c#
 ### c/c++
